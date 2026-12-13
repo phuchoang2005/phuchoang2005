@@ -64,49 +64,6 @@ challenge my limitations, and become a better engineer.
 ![macOS](https://img.shields.io/badge/macOS-000000?style=flat-square&logo=apple&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 
-## What I Build
-
-### Multi-Seller E-Commerce Marketplace
-
-![Status](https://img.shields.io/badge/Status-In_Development-2EA44F?style=flat-square)
-![Java](https://img.shields.io/badge/Java-21-ED8B00?style=flat-square)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square)
-
-An ongoing project exploring how a multi-seller digital marketplace
-can connect customers, merchants, and business operations through
-a unified software platform.
-
-Through this project, I aim to deepen my understanding of complex
-business domains, software architecture, system reliability, and
-the evolution of software products beyond their initial implementation.
-
-### Student Management System
-
-![Status](https://img.shields.io/badge/Status-Completed-0969DA?style=flat-square)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square)
-
-An academic information system designed to simplify student administration,
-course enrollment, and academic resource management.
-
-This project represents my interest in transforming organizational
-requirements into accessible, reliable, and maintainable applications.
-
-### Authentication & Authorization Servlet API
-
-![Status](https://img.shields.io/badge/Status-Completed-0969DA?style=flat-square)
-![Java](https://img.shields.io/badge/Java-21-ED8B00?style=flat-square)
-![Jakarta Servlet](https://img.shields.io/badge/Jakarta_Servlet-005A9C?style=flat-square)
-
-An experimental project built to understand the fundamental mechanisms
-behind modern Java web frameworks.
-
-Rather than relying entirely on existing abstractions, I wanted to
-explore how web frameworks manage requests, security, data access,
-and transactions from their underlying foundations.
-
 ## My Development Journey
 
 | Phase | Focus |
@@ -117,7 +74,7 @@ and transactions from their underlying foundations.
 | Current Focus | Full-stack engineering, software architecture, and system reliability |
 | Future Direction | Building sustainable and scalable software products |
 
-## What I Want to Build Next
+## What I Want to Buil
 
 I want to continue developing software products that address meaningful
 problems rather than simply demonstrate the use of a particular technology.
