@@ -27,6 +27,8 @@ and improve software systems.
 For me, every project is an opportunity to explore new perspectives,
 challenge my limitations, and become a better engineer.
 
+Find more about me [here](https://landing-page-one-sooty-72.vercel.app/)
+
 ## Technologies I Work With
 
 ### Programming Languages
