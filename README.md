@@ -74,7 +74,7 @@ challenge my limitations, and become a better engineer.
 | Current Focus | Full-stack engineering, software architecture, and system reliability |
 | Future Direction | Building sustainable and scalable software products |
 
-## What I Want to Buil
+## What I Want to Build
 
 I want to continue developing software products that address meaningful
 problems rather than simply demonstrate the use of a particular technology.
